@@ -1,24 +1,21 @@
-<h1>
-  📘Projeto Tabuada em Java
-</h1>
-O **Projeto Tabuada em Java** é uma aplicação desenvolvida para execução no terminal, permitindo ao usuário visualizar tabuadas de forma interativa.
+<h1 align="center"> Projeto Tabuada em Java </h1>
 
-O programa apresenta um menu onde é possível escolher:
-
-- Tabuada do **1 ao 10**
-- Exibir **todas as tabuadas**
-- Encerrar o sistema quando desejar
-
-Este projeto foi criado com foco no aprendizado dos conceitos fundamentais da linguagem Java e da lógica de programação.
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge">
-  <img src="https://img.shields.io/github/stars/seu-usuario/seu-repositorio?style=for-the-badge">
+<p align="center">
+  ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦
 </p>
 
-## 🖥️ Demonstração
+Este projeto consiste em um **programa de tabuada interativa** executado via terminal, permitindo ao usuário escolher qual tabuada deseja visualizar.
+
+O sistema foi desenvolvido para praticar conceitos fundamentais da programação em Java e fortalecer a lógica de programação.
+
+✧˖° O usuário pode:
+
+- 🔢 Escolher tabuadas de **1 até 10**
+- 📚 Visualizar **todas as tabuadas**
+- 🚪 Encerrar o programa quando desejar
+
+
+## ✧˖° Demonstração
 
 ```text
 ============== TABUADA ==============
@@ -27,83 +24,93 @@ Este projeto foi criado com foco no aprendizado dos conceitos fundamentais da li
 - 3       - 6     - 9     - 0 (Sair)
 =====================================
 Escolha uma Opção:
-
-```
-## 🚀 Funcionalidades
-
-✅ Menu interativo
-
-✅ Tabuada individual (1–10)
-
-✅ Todas as tabuadas automaticamente
-
-✅ Validação de opções inválidas
-
-✅ Loop contínuo até sair
-
-## 🧠 Conceitos Praticados
-
- - while → repetição do programa
-
- - for → cálculo das tabuadas
-
- - switch case → controle do menu
-
- - Scanner → entrada de dados
-
- - Organização de fluxo lógico
-
-## 💻 Tecnologias
-
-☕ Java
-
-💻 Terminal
-
-🧩 VS Code / IntelliJ / Eclipse
-
-## 📂 Estrutura
-```
-📦 tabuada-java
- ┣ 📜 App.java
- ┗ 📜 README.md
-```
-## ▶️ Como Executar
-
-```bash
-🔹 Clonar o repositório
-git clone https://github.com/KauanyBarbosa/Tabuada-Java.git
-
-🔹 Entrar na pasta
-cd tabuada-java
-
-🔹 Compilar
-javac App.java
-
-🔹 Executar
-java App
-
 ```
 
-## 🌸 Fluxograma do Programa
+## ✧˖° Funcionalidades
+
+✨ Menu interativo no terminal  
+🧮 Exibição de tabuadas individuais  
+📚 Opção de todas as tabuadas  
+⚠️ Tratamento de opção inválida  
+🔄 Execução contínua até sair  
+
+
+## ✧˖° Conceitos Praticados
+
+- 🔁 Estrutura `while` 
+- 🔄 Laços `for`
+- 🎯 `switch case`
+- ⌨️ Entrada de dados com `Scanner`
+- 🧩 Lógica de programação
+
+--- 
+
+<h3 align="center">  ⋆  ˚ ｡ ⋆ ୨୧ ˚ ✦ . ⁺   Fluxograma do Programa   ⋆  ˚ ｡ ⋆ ୨୧ ˚ ✦ . ⁺ </h3>
 
 ```mermaid
-flowchart TD
-    A([🚀 Início do Programa])
-    B[Exibir Menu]
-    C{Escolher Opção}
+flowchart TB
 
-    D[Mostrar Tabuada]
-    E[Mostrar Todas]
-    F[Opção Inválida]
-    G([Encerrar])
+    Start([Inicio])
+    Menu[Exibir Menu]
+    Escolha{Opcao escolhida?}
 
-    A --> B
-    B --> C
+    Tabuada[Mostrar Tabuada 1 a 10]
+    Todas[Mostrar Todas as Tabuadas]
+    Erro[Opcao Invalida]
 
-    C -->|1 a 10| D --> B
-    C -->|11| E --> B
-    C -->|0| G
-    C -->|Outro valor| F --> B
+    Fim([Encerrar Programa])
+
+    Start --> Menu --> Escolha
+
+    Escolha -->|1-10| Tabuada --> Menu
+    Escolha -->|11| Todas --> Menu
+    Escolha -->|0| Fim
+    Escolha -->|Outra| Erro --> Menu
+
+    classDef inicio fill:#fff1f2,stroke:#f472b6,stroke-width:2px,color:#000;
+    classDef menu fill:#f0f9ff,stroke:#38bdf8,stroke-width:2px,color:#000;
+    classDef decisao fill:#fefce8,stroke:#facc15,stroke-width:2px,color:#000;
+    classDef acao fill:#f5f3ff,stroke:#a78bfa,stroke-width:2px,color:#000;
+    classDef erro fill:#fee2e2,stroke:#ef4444,stroke-width:2px,color:#000;
+    classDef fim fill:#ecfeff,stroke:#22d3ee,stroke-width:2px,color:#000;
+
+    class Start inicio;
+    class Menu menu;
+    class Escolha decisao;
+    class Tabuada,Todas acao;
+    class Erro erro;
+    class Fim fim;
 ```
+
 ---
-<p align="center"> <b>Kauany Barbosa</b><br> Estudante de Desenvolvimento de Sistemas 💻✨ </p>
+
+## ✧˖° Como Executar
+
+### ✧ Clonar repositório
+```bash
+git clone https://github.com/KauanyBarbosa/Tabuada-Java.git
+```
+
+### ✧ Compilar
+```bash
+javac App.java
+```
+
+### ✧ Executar
+```bash
+java App
+```
+
+## ✧˖° Tecnologias Utilizadas
+
+- ☕ Java  
+- 💻 Terminal / Console  
+- 🧩 VS Code / IntelliJ / Eclipse  
+
+---
+
+<p align="center">
+✦ . 　⁺ <b>Kauany Barbosa</b> ✦ . 　⁺ <br>
+ ｡ ⋆ ୨୧ ˚ ✦ . ⁺ Iniciante em Desenvolvimento  ˚ ｡ ⋆ ୨୧ ˚ ✦ . 
+</p>
+
